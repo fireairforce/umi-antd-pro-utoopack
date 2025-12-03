@@ -4,9 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  '@utoo/pack': 1.0.1-alpha.0
-
 importers:
 
   .:
@@ -79,8 +76,8 @@ importers:
         specifier: ^6.1.11
         version: 6.1.11
       '@umijs/max':
-        specifier: ^4.6.0
-        version: 4.6.0(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(@types/webpack@5.28.5)(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
+        specifier: ^4.6.3
+        version: 4.6.3(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(@types/webpack@5.28.5)(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
       cross-env:
         specifier: ^7.0.3
         version: 7.0.3
@@ -113,7 +110,7 @@ importers:
         version: 5.9.3
       umi-presets-pro:
         specifier: ^2.0.3
-        version: 2.0.3(@babel/core@7.28.5)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(antd@5.29.1(date-fns@2.30.0)(moment@2.30.1)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(chokidar@3.6.0)(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(encoding@0.1.13)(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(typescript@5.9.3)(umi@4.6.0(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0))
+        version: 2.0.3(@babel/core@7.28.5)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(antd@5.29.1(date-fns@2.30.0)(moment@2.30.1)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(chokidar@3.6.0)(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(encoding@0.1.13)(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(typescript@5.9.3)(umi@4.6.3(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0))
       umi-serve:
         specifier: ^1.9.11
         version: 1.9.11(@babel/core@7.28.5)
@@ -2864,14 +2861,14 @@ packages:
     resolution: {integrity: sha512-07ny+LHRzQXepkGg6w0mFY41fVUNBrL2Roj/++7V1txKugfjm/Ci/qSND03r2RhlJhJYMcTn9AhhSSqQp0Ysyw==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
 
-  '@umijs/ast@4.6.0':
-    resolution: {integrity: sha512-SkHGpmNK7BJiStEWqZIKzDqcuc9Y1D1xirR8bkoHsUqAqwhVoAN/MoK94HCNL/kRTIPdJJKAC4BGBxCDLMdlrw==}
+  '@umijs/ast@4.6.3':
+    resolution: {integrity: sha512-f0QecwfTRdExe9kBbrjyTjShsqqvT4IcLj2V58FcX30BMEs53lZAposqY9FOfpCHVg6Nkm2Ff8fOtifw1nin6w==}
 
-  '@umijs/babel-preset-umi@4.6.0':
-    resolution: {integrity: sha512-nJUWypGwgHeT8PO8U6L6vvoO+veV++ig/pBou3ZceNOj1ORZiEEmNUQksUPErzpTAUvy3oOjaQjq9BCE7F71Bw==}
+  '@umijs/babel-preset-umi@4.6.3':
+    resolution: {integrity: sha512-eDswzn975g7A4Oh+rvUkHoySw8S+Ync6XF6982BvluT+5c5YyGSAwrnGnc6aAcennSDSMXNvLRdNRKrK7eakVQ==}
 
-  '@umijs/bundler-esbuild@4.6.0':
-    resolution: {integrity: sha512-097+QgW7VXcvp278tGqvigH7qWrhoESelpx6N+vzXUT0lIMGWmxH3LY3OF/h+Qjw+ahcrPwGV6RwJqN/WfEVLg==}
+  '@umijs/bundler-esbuild@4.6.3':
+    resolution: {integrity: sha512-FjlyMgYN8ZRUEhjDW08OpxFHGTuNjKQ0eL9bL2kMyy2/JAKPZfhjxICCWnd7Nj///e+1g7voEixrOXMKI2UNlQ==}
     hasBin: true
 
   '@umijs/bundler-mako@0.11.10':
@@ -2883,25 +2880,25 @@ packages:
   '@umijs/bundler-utils@4.5.3':
     resolution: {integrity: sha512-3W++ipGeNwctBkoK810VJQCnY3sGKv4M0Pw5SFba/HURNRr/i2S9XcewvykChQhGGLJEuuDkH19wpSVsFQHOow==}
 
-  '@umijs/bundler-utils@4.6.0':
-    resolution: {integrity: sha512-EhJW2pRIi4pyhXpViTFt63WQHlMPqbB4aaGPZwmK/zgVsCIVl8UmVeDLaNd5lYHcRah2G6M6pdo6PgDkjZ6XmA==}
+  '@umijs/bundler-utils@4.6.3':
+    resolution: {integrity: sha512-8pqVg2LXtCUR5MN9E5OAPpHoycwaNdeOH4OogcthzTsOT2lnVwbm60MIyNQyAvkQXPKN5WeHVWG4MryyRJLTfw==}
 
-  '@umijs/bundler-utoopack@4.6.0':
-    resolution: {integrity: sha512-UJOu7ITSvJIM+Sg+Zs7n+P24DcwofljGwtwdrrMksECZhAw7WfMRaEEocZ5DW+n7WDImo9z0smE6sSKmj+yTiA==}
+  '@umijs/bundler-utoopack@4.6.3':
+    resolution: {integrity: sha512-gefAOj0CeJFLHMXFM+B7rVpCtIyVqY4ISe2nPgk1kyMaQxGvQ+P9x0qXTQa0Xe/SrVXWr73eO0n9ePUHIVQ5mw==}
 
-  '@umijs/bundler-vite@4.6.0':
-    resolution: {integrity: sha512-DYABTaZJHUldXvScvCV9rkq8rsWslNE92QGYrXZvsriloBw+oZLaXO57ZvE7F6pdu5W51sEtUwi5P6JOsTCFDg==}
+  '@umijs/bundler-vite@4.6.3':
+    resolution: {integrity: sha512-gNslwjgQ3cY2l/YWjEaER9XIqLJbwS5iLOBGTlfQv8jAUjiOoRHYuGRBJK14MsDXrpqi2FtzqLx87fRKIj0OeA==}
     hasBin: true
 
-  '@umijs/bundler-webpack@4.6.0':
-    resolution: {integrity: sha512-OIqbM1tJgZKOBOu0nY1nlrIrcIuImve6BxhVyJqeniSSZIjlN1Gpw3nqRUshC3NR0yHj6pX3+VLghinUxrBcpA==}
+  '@umijs/bundler-webpack@4.6.3':
+    resolution: {integrity: sha512-HKUr0kceV//oQa/Mtcm3bCoc6QyGTk8TZA7dBwY/9j5s0T0eevz6NQAYRKOYPSB0oXG6lax6IK4ojwIXJ+qOcQ==}
     hasBin: true
 
   '@umijs/case-sensitive-paths-webpack-plugin@1.0.1':
     resolution: {integrity: sha512-kDKJ8yTarxwxGJDInG33hOpaQRZ//XpNuuznQ/1Mscypw6kappzFmrBr2dOYave++K7JHouoANF354UpbEQw0Q==}
 
-  '@umijs/core@4.6.0':
-    resolution: {integrity: sha512-eP76ck6RuSwmvGWqnsiUpl6CknPUxTXfJslOzmBqIx822gF7n+B7VU1ouVNd2J56yPD4A9WzxQHhWQrQblRFSg==}
+  '@umijs/core@4.6.3':
+    resolution: {integrity: sha512-CvDwh0srU51dQIQosPVvL9H2k38i0KpWilnp75YMsI50ppZKyiKS8UGsLmCwJRggEJtY6syrbER4Af3E/A5l3w==}
 
   '@umijs/did-you-know@1.0.4':
     resolution: {integrity: sha512-eAHGNRZe9b7nOXINBIWNga/Nh0LWyTILXtFVcEDiJBXhehUi5OtpPHnA18KCgfmsOFxYPt5fzdumHTYQKm92Vw==}
@@ -2974,8 +2971,8 @@ packages:
   '@umijs/history@5.3.1':
     resolution: {integrity: sha512-/e0cEGrR2bIWQD7pRl3dl9dcyRGeC9hoW0OCvUTT/hjY0EfUrkd6G8ZanVghPMpDuY5usxq9GVcvrT8KNXLWvA==}
 
-  '@umijs/lint@4.6.0':
-    resolution: {integrity: sha512-AZBZkxjTY4KL9IrhrPoL7g/4Dy9QwwdxaC6LrsHaeMt1SmAy1SlxctpfXoejaHmG2GAsJ808aYiwEEo/8y8tWg==}
+  '@umijs/lint@4.6.3':
+    resolution: {integrity: sha512-pla3XcDCDJkMG1xkTiod1AtcRddghJolG8eTHTHaLlR635jby3cUnnDkDA9ff10zjISAIgEi+bVjRnhmPyAFuQ==}
 
   '@umijs/mako-darwin-arm64@0.11.10':
     resolution: {integrity: sha512-kCn0mJx2Hq4RIkMNIzMDOdO4JSWq120auFmSEleHkfrFFFqSWX2qgz5mR5VI7kaPH0GUh0+hwfRkjEVGysJGjA==}
@@ -3033,19 +3030,19 @@ packages:
   '@umijs/max-plugin-openapi@2.0.3':
     resolution: {integrity: sha512-pV2GLscYHdOYNbQ1jgC+s99CGYFHegT/B+uRWVomL6+2mCdm9mP/KDSzGjkLZpL7PeXDlfPMsx/vSqAvDBGE2A==}
 
-  '@umijs/max@4.6.0':
-    resolution: {integrity: sha512-lu+6An+HoJq8H0DMzF6u6DrNRHL3zkEV0Nwe8Cd2zxXS4isTpSqnFPyeGn1z2pf6dD/hlrLvnwu/K9tKB+Drbw==}
+  '@umijs/max@4.6.3':
+    resolution: {integrity: sha512-arUsC1oIG6wvbNBTwnqTlo9UbgCDD6y/LHjR79ragkT6GzuVt8rlLTD9aN1uFF/6ZWwWLT+meg6ykdGx9WNtvw==}
     hasBin: true
 
-  '@umijs/mfsu@4.6.0':
-    resolution: {integrity: sha512-groIsVu2VD92HvuoUUkGn0DESg/uapcwOFhnICf/d5GPRNPxA6HVuujpZplKABy0j2Ga3Mr16itHDRjov/PEGw==}
+  '@umijs/mfsu@4.6.3':
+    resolution: {integrity: sha512-NB5+22AwVgtCHuO/8OdwYO+5Brxd2005DTvuDEd4ikAjPdcy7XI54SQdQB8Eh8KkLMFLlf2T9QNChuRLBWPxZw==}
 
   '@umijs/openapi@1.14.1':
     resolution: {integrity: sha512-riFsBjdg6OLNKWCxSyZ4BFmVKd1KkkGebxUCoDiKfz1p6L5CBiw8yVZd8J22Q/fwxKdYQ75GOCkjNouL3bGoYg==}
     hasBin: true
 
-  '@umijs/plugin-run@4.6.0':
-    resolution: {integrity: sha512-AdrubWEapZGb3AvsYHM19+JMYB5Uck9qCM67VfsrLD+fephHj4hrvCCqeIYio0R47vQ60ziam2oahevsHciKFw==}
+  '@umijs/plugin-run@4.6.3':
+    resolution: {integrity: sha512-YYKM35Qm7g7LQrrvdujkp4+U2OIl4xdUoCW8hrjQHLd6XuXhPsxx1jFwMG31GvZ2LB8xZ/9pRYEuIYo8Cy+05w==}
 
   '@umijs/plugins@4.4.11':
     resolution: {integrity: sha512-5I3cuCSr5yW+uDlBVwwghOcOj9Q+Gqy0X3mWzKCoPfKWtxDK5q4CxoR1OfiBzRJ+asS+/CPHg4CVDJA+cmxSTA==}
@@ -3053,11 +3050,11 @@ packages:
   '@umijs/plugins@4.5.3':
     resolution: {integrity: sha512-phUBI96lmK9j7CRVpXT2yCV59lxz4rKZUiS4UXOLY9wAmBSgLIINJFsO8+Dv7df9eU/d3xTdNgO9YyojbknWeA==}
 
-  '@umijs/plugins@4.6.0':
-    resolution: {integrity: sha512-/EnK0NK2+6Y4uhQGx3XNL1thN2/UJkngPKeAewPUs24QQ/EEIlg5GczrTlj5AK97m2o6resNBGvtxFKp+7KTDQ==}
+  '@umijs/plugins@4.6.3':
+    resolution: {integrity: sha512-RHtKaWExwRfiW52SFwiHWFV73jPlp8320RXR028wqUc5KMvzQyye2fkE7cxuMQEY9+a7jMN7QzPKkKdUNeTr0w==}
 
-  '@umijs/preset-umi@4.6.0':
-    resolution: {integrity: sha512-MDtDbBt8lcBtJ3C2RvV9LHxF2prwF7JgJElLjM6CYGrgcHoCrGjUF861CnqEISMa/0otMzQma0WbzpVWaiOzhA==}
+  '@umijs/preset-umi@4.6.3':
+    resolution: {integrity: sha512-C5IJYqfuDvdwEcoxXPd+CYNUQS+ZmT38NWahzdRa/CnWqo6sN5NhKv4fQynqsjSpg+bX7hkIlOQBNUdmiVfrew==}
 
   '@umijs/react-refresh-webpack-plugin@0.5.11':
     resolution: {integrity: sha512-RtFvB+/GmjRhpHcqNgnw8iWZpTlxOnmNxi8eDcecxMmxmSgeDj25LV0jr4Q6rOhv3GTIfVGBhkwz+khGT5tfmg==}
@@ -3085,8 +3082,8 @@ packages:
       webpack-plugin-serve:
         optional: true
 
-  '@umijs/renderer-react@4.6.0':
-    resolution: {integrity: sha512-DabaFkfoCJGBsYTJHd9aIgxOG6wroLA1FSleQEWrOp5dz9yj0bea4AeD5J1VwcyY+KHmc9rDT/E+7gS2kJzxWA==}
+  '@umijs/renderer-react@4.6.3':
+    resolution: {integrity: sha512-3GdTaK7XG8NEzY38CgiZGUmCTEtPeWnxk5JhNO+5VRXl5Hg1OK0gFP4iQAPE0gMSutsxqTYHzOY1ZCPq7+Gy/A==}
     peerDependencies:
       react: '>=16.8'
       react-dom: '>=16.8'
@@ -3099,11 +3096,11 @@ packages:
   '@umijs/route-utils@4.0.3':
     resolution: {integrity: sha512-zPEcYhl1cSfkSRDzzGgoD1mDvGjxoOTJFvkn55srfgdQ3NZe2ZMCScCU6DEnOxuKP1XDVf8pqyqCDVd2+RCQIw==}
 
-  '@umijs/server@4.6.0':
-    resolution: {integrity: sha512-6wQlCcHFl14c2LfQmVy99bybcB00v1DomKYOwN4l0PPU2RRfhIzMx7mEk5WLKniUOYPmyyMqPPo/uRPpYMrldQ==}
+  '@umijs/server@4.6.3':
+    resolution: {integrity: sha512-708xuGJMS9FJ9ef7Ek7qYsyah4MoLui5IcMFXki0yvsv7M1kYt8pCRRKV4EwofEw6pZ2Kke083YGsrjjNYNBEg==}
 
-  '@umijs/test@4.6.0':
-    resolution: {integrity: sha512-rjF6rld78yiF4cVPJ8dyXXj0JyADlqO2Fh87xV8HPpUJGYk7e3L5Vo3XSllbr/mt7IrjBB+o3wyVP3D8c57wvw==}
+  '@umijs/test@4.6.3':
+    resolution: {integrity: sha512-/Xkip0iv5R/BYUn1pvIbfncpHAoeD0vo8PmANLwYZx1yhQ7E0TGmxeO4ZOVc/Cri85ARgnFaBWEu8qR9eHODIQ==}
 
   '@umijs/ui@3.0.1':
     resolution: {integrity: sha512-zcz37AJH0xt/6XVVbyO/hmsK9Hq4vH23HZ4KYVi5A8rbM9KeJkJigTS7ELOdArawZhVNGe+h3a5Oixs4a2QsWw==}
@@ -3119,14 +3116,14 @@ packages:
   '@umijs/utils@4.5.3':
     resolution: {integrity: sha512-T94e+rSKUtQSR/svmg3XMiz3qpecUYGVCZHHjwWXcr4jwo42WvFOWLRiM9nor+JsMTjv32s4NE6lfXceLzWWdA==}
 
-  '@umijs/utils@4.6.0':
-    resolution: {integrity: sha512-7TzDE3Gz4jmVg4fOvDGd996rIPOW6ylV/ZLdYPRgDgeHvm7yMOrb4gCw9dqbLv8xL72MADv0XLAZ6Bzcd8fIEg==}
+  '@umijs/utils@4.6.3':
+    resolution: {integrity: sha512-PFtyuElWw53wyJ1dCyT4oHi5kjzNFziQFNiowh2WfjJLTK5hd3QDSOH+rhWf0QsamzHt13VE4uZ8+OzrBp5FOg==}
 
   '@umijs/valtio@1.0.4':
     resolution: {integrity: sha512-2PmAU4rNQbBqrWpJ86Si9UGC23JapkYw8k7Hna6V8DHLaEYJENdp2e/IKLPHSPghzrdQtbUHSoOAUsBd4i4OzQ==}
 
-  '@umijs/zod2ts@4.6.0':
-    resolution: {integrity: sha512-bGfDR1ctDdvy5w+7fSghcku5LIY8Je4BdlTR6zPoVhWkKanJAD3bh1K4H3hmEofBa2OJVM90J0P/BLb5zSy0Hw==}
+  '@umijs/zod2ts@4.6.3':
+    resolution: {integrity: sha512-Rbv0x0wZCx8Bh3RGVtk7iCGOtyPUDFrf2wbDPt/1hfilWi3GRrsXMBmHoaSYaGLJPNnRLqSrz8i360CToV2Rjg==}
 
   '@ungap/structured-clone@1.3.0':
     resolution: {integrity: sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g==}
@@ -3226,38 +3223,38 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@utoo/pack-darwin-arm64@1.0.1-alpha.0':
-    resolution: {integrity: sha512-MLcDdt+fIVhYU8OZi0pA6PY7vl41lcsSRUVCX1peIcWQV7V7WGTQ+Q2VLTStJCUAkoeC79XOEvuvky1cya08ZA==}
+  '@utoo/pack-darwin-arm64@1.0.2':
+    resolution: {integrity: sha512-tVzJYN8Mtvh0a2Ho1pCYEVYAX6yBoIhmQgFU/IIhKAY/3krqMK1CzxfNL0OGBav/26v27RbwoNSDp/cI0+t5PQ==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [darwin]
 
-  '@utoo/pack-darwin-x64@1.0.1-alpha.0':
-    resolution: {integrity: sha512-PhqzGyYEwHkWNdP+YmajJmSXP6ilm5i8KYdE5On6bgdyIubjQQ9K+a+DT5kIhBmeXsmNJIiglq1FifDVzklziw==}
+  '@utoo/pack-darwin-x64@1.0.2':
+    resolution: {integrity: sha512-/9sGuLoaZ+Pz/fdJpNGwK2Gwu/oFwHWu3IzpK2E4krpAHfogH5PVqp/xw517TPDMTmQc9PQqLejtm/fOgUdRtA==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [darwin]
 
-  '@utoo/pack-linux-arm64-gnu@1.0.1-alpha.0':
-    resolution: {integrity: sha512-vqplhPXfFyavWWJ7OohO2peAhM3IGuNAiaT0DYXZl3ETsWeRFdbr+jyWEubYlty2Me1gQctYapLNweFgKgdhUg==}
+  '@utoo/pack-linux-arm64-gnu@1.0.2':
+    resolution: {integrity: sha512-582olIm/s1+7FblaPU5iEhYYS1mPrwlKlGzTNaol6QLwXkjKi8HxehbzLrgU/XP1hN09ZYvJsAIMbxNLg+1MDw==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [linux]
 
-  '@utoo/pack-linux-arm64-musl@1.0.1-alpha.0':
-    resolution: {integrity: sha512-SDwYaLKOjAgoMX1f1k92wPgtxUE24N75DACUKCMQcfkfRqv1zSPGoFHQ9k0HB2HJvL+fVXNQtTAAdEK8Qj7w0w==}
+  '@utoo/pack-linux-arm64-musl@1.0.2':
+    resolution: {integrity: sha512-UH4+YjILbRE6ydZO+z92zbujvGB9QANmtLdbIfxUpbWe8nM68zgc3ydca8Cj9jJWMkci5CWYxGV4QsuQawwWkQ==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [linux]
 
-  '@utoo/pack-linux-x64-gnu@1.0.1-alpha.0':
-    resolution: {integrity: sha512-n3WUJixoiYlkZSEH8SnmdqQsy8AsP1Eq7hJz0lRbSDZXx5LNcwJIxsFXAMGHwCZ4dDq+dMTx1FnKbBkGA3iqfA==}
+  '@utoo/pack-linux-x64-gnu@1.0.2':
+    resolution: {integrity: sha512-qH5ca+xCNGBn/kPNceaa1GuEu5+FNN2g3PZH30Wb/6GuJWof9xsrzqGlwKK26GiQUIe3TI5bRAl1/2ZkyXHfcQ==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [linux]
 
-  '@utoo/pack-linux-x64-musl@1.0.1-alpha.0':
-    resolution: {integrity: sha512-14Xu5v0yKtOa6jEKDaPw6tP7ops42nh+uuVfR2OEUZ7Idpbs5tppe0q6s1ktRRkKIZpb3VfzOQiR+Klj4S8FXQ==}
+  '@utoo/pack-linux-x64-musl@1.0.2':
+    resolution: {integrity: sha512-eCejKr3AOkuUKd7PzIC6f+E9OzQqCyH9osKHa8KJH90b6oh1JgrzF8qKGyF2hOMJy3n2I80BctfA8HkDcD65gQ==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [linux]
@@ -3266,14 +3263,14 @@ packages:
     resolution: {integrity: sha512-CATHVePPWDirHvej0dR2x6nYPHjXgggpiMPOC846z1a9En20r3G1xrMkDBcNDbKlWJ2uF+kyR3qzcrLCCH+YCw==}
     engines: {node: '>= 20'}
 
-  '@utoo/pack-win32-x64-msvc@1.0.1-alpha.0':
-    resolution: {integrity: sha512-lcAp7JvJJAHgtsrtBxmGtvORqtMgarjUtt0qmOMECXJ13VfUVeQlGBlzEQxfODueD4xQ4sFMZz40Pz6P3dKMSw==}
+  '@utoo/pack-win32-x64-msvc@1.0.2':
+    resolution: {integrity: sha512-BAGRgZSDaksxndOn/KzuzeyHpCEewsj2TXO7nHdiw643YrD8cBvedaQ/gR6iZCNX8hh48Zzy2euC1EtjQ+qdsw==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [win32]
 
-  '@utoo/pack@1.0.1-alpha.0':
-    resolution: {integrity: sha512-bNFfFleSiz0yVUWTZThyN7wmStBHLhxzJX7VRy1yqcrC2F9UIKBQd8tBJoRgttNP/t0vXZWahkoUQtDvcXgvkQ==}
+  '@utoo/pack@1.0.2':
+    resolution: {integrity: sha512-Tfho+Rs0OUWJjzl1KotTIr0l7BXwc3tKHjaOwoXPcRjYazxgcWAozN0Y7a6wF8iaefSvzzoz5ViTlTTb3391MA==}
     engines: {node: '>= 20'}
     peerDependencies:
       '@types/webpack': ^5.28.5
@@ -10568,8 +10565,8 @@ packages:
   umi-utils@1.7.3:
     resolution: {integrity: sha512-KLUGIKXkuPOq8LACQN57nj9rSPIjLz8eLbR4mZpihJ3BgL3f1bZFvmUV/VYHr9D7PfFH2Vb1Y6UAOuNkKL9g2g==}
 
-  umi@4.6.0:
-    resolution: {integrity: sha512-6tRwu/4q6MyoZJ36+ZdOB1qlSlAehQvFjIxER6Wc9p43vATLKpycJyFBKC15SBboUny9hBu/0Oh9zsws1+9VIA==}
+  umi@4.6.3:
+    resolution: {integrity: sha512-8R6OyXClfQVA+7o4rMJVvnpYZlwUIjwIKE8X9FAmpf0rDnu0KDGEgnm9b5eazTF+jZ1AJF+K1bqHCv127QDcoQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -14102,14 +14099,14 @@ snapshots:
 
   '@loadable/component@5.15.2(react@18.3.1)':
     dependencies:
-      '@babel/runtime': 7.23.6
+      '@babel/runtime': 7.28.4
       hoist-non-react-statics: 3.3.2
       react: 18.3.1
       react-is: 16.13.1
 
   '@loadable/component@5.15.2(react@19.2.0)':
     dependencies:
-      '@babel/runtime': 7.23.6
+      '@babel/runtime': 7.28.4
       hoist-non-react-statics: 3.3.2
       react: 19.2.0
       react-is: 16.13.1
@@ -14602,7 +14599,7 @@ snapshots:
 
   '@stylelint/postcss-css-in-js@0.38.0(postcss-syntax@0.36.2(postcss@8.5.6))(postcss@8.5.6)':
     dependencies:
-      '@babel/core': 7.23.6
+      '@babel/core': 7.28.5
       postcss: 8.5.6
       postcss-syntax: 0.36.2(postcss@8.5.6)
     transitivePeerDependencies:
@@ -15234,26 +15231,26 @@ snapshots:
       '@typescript-eslint/types': 5.62.0
       eslint-visitor-keys: 3.4.3
 
-  '@umijs/ast@4.6.0':
+  '@umijs/ast@4.6.3':
     dependencies:
-      '@umijs/bundler-utils': 4.6.0
+      '@umijs/bundler-utils': 4.6.3
     transitivePeerDependencies:
       - supports-color
 
-  '@umijs/babel-preset-umi@4.6.0':
+  '@umijs/babel-preset-umi@4.6.3':
     dependencies:
       '@babel/runtime': 7.23.6
       '@bloomberg/record-tuple-polyfill': 0.0.4
-      '@umijs/bundler-utils': 4.6.0
-      '@umijs/utils': 4.6.0
+      '@umijs/bundler-utils': 4.6.3
+      '@umijs/utils': 4.6.3
       core-js: 3.34.0
     transitivePeerDependencies:
       - supports-color
 
-  '@umijs/bundler-esbuild@4.6.0':
+  '@umijs/bundler-esbuild@4.6.3':
     dependencies:
-      '@umijs/bundler-utils': 4.6.0
-      '@umijs/utils': 4.6.0
+      '@umijs/bundler-utils': 4.6.3
+      '@umijs/utils': 4.6.3
       enhanced-resolve: 5.9.3
       postcss: 8.5.6
       postcss-flexbugs-fixes: 5.0.2(postcss@8.5.6)
@@ -15263,7 +15260,7 @@ snapshots:
 
   '@umijs/bundler-mako@0.11.10(postcss@8.5.6)(sass@1.54.0)(typescript@5.9.3)(webpack@5.103.0)':
     dependencies:
-      '@umijs/bundler-utils': 4.6.0
+      '@umijs/bundler-utils': 4.6.3
       '@umijs/mako': 0.11.10(postcss@8.5.6)(sass@1.54.0)(typescript@5.9.3)(webpack@5.103.0)
       chalk: 4.1.2
       compression: 1.8.1
@@ -15305,9 +15302,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@umijs/bundler-utils@4.6.0':
+  '@umijs/bundler-utils@4.6.3':
     dependencies:
-      '@umijs/utils': 4.6.0
+      '@umijs/utils': 4.6.3
       esbuild: 0.21.4
       regenerate: 1.4.2
       regenerate-unicode-properties: 10.1.1
@@ -15315,11 +15312,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@umijs/bundler-utoopack@4.6.0(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)':
+  '@umijs/bundler-utoopack@4.6.3(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)':
     dependencies:
-      '@umijs/bundler-utils': 4.6.0
-      '@umijs/bundler-webpack': 4.6.0(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
-      '@utoo/pack': 1.0.1-alpha.0(@types/webpack@5.28.5)(webpack@5.103.0)
+      '@umijs/bundler-utils': 4.6.3
+      '@umijs/bundler-webpack': 4.6.3(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
+      '@utoo/pack': 1.0.2(@types/webpack@5.28.5)(webpack@5.103.0)
       compression: 1.8.1
       connect-history-api-fallback: 2.0.0
       cors: 2.8.5
@@ -15342,11 +15339,11 @@ snapshots:
       - webpack-hot-middleware
       - webpack-plugin-serve
 
-  '@umijs/bundler-vite@4.6.0(@types/node@24.10.1)(lightningcss@1.22.1)(postcss@8.5.6)(rollup@3.29.5)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1)':
+  '@umijs/bundler-vite@4.6.3(@types/node@24.10.1)(lightningcss@1.22.1)(postcss@8.5.6)(rollup@3.29.5)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1)':
     dependencies:
       '@svgr/core': 6.5.1
-      '@umijs/bundler-utils': 4.6.0
-      '@umijs/utils': 4.6.0
+      '@umijs/bundler-utils': 4.6.3
+      '@umijs/utils': 4.6.3
       '@vitejs/plugin-react': 4.0.0(vite@4.5.2(@types/node@24.10.1)(less@4.1.3)(lightningcss@1.22.1)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1))
       core-js: 3.34.0
       less: 4.1.3
@@ -15365,18 +15362,18 @@ snapshots:
       - supports-color
       - terser
 
-  '@umijs/bundler-webpack@4.6.0(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)':
+  '@umijs/bundler-webpack@4.6.3(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)':
     dependencies:
       '@svgr/core': 6.5.1
       '@svgr/plugin-jsx': 6.5.1(@svgr/core@6.5.1)
       '@svgr/plugin-svgo': 6.5.1(@svgr/core@6.5.1)
       '@types/hapi__joi': 17.1.9
-      '@umijs/babel-preset-umi': 4.6.0
-      '@umijs/bundler-utils': 4.6.0
+      '@umijs/babel-preset-umi': 4.6.3
+      '@umijs/bundler-utils': 4.6.3
       '@umijs/case-sensitive-paths-webpack-plugin': 1.0.1
-      '@umijs/mfsu': 4.6.0
+      '@umijs/mfsu': 4.6.3
       '@umijs/react-refresh-webpack-plugin': 0.5.11(@types/webpack@5.28.5)(react-refresh@0.14.0)(type-fest@0.21.3)(webpack@5.103.0)
-      '@umijs/utils': 4.6.0
+      '@umijs/utils': 4.6.3
       cors: 2.8.5
       css-loader: 6.7.1(webpack@5.103.0)
       es5-imcompatible-versions: 0.1.90
@@ -15401,10 +15398,10 @@ snapshots:
 
   '@umijs/case-sensitive-paths-webpack-plugin@1.0.1': {}
 
-  '@umijs/core@4.6.0':
+  '@umijs/core@4.6.3':
     dependencies:
-      '@umijs/bundler-utils': 4.6.0
-      '@umijs/utils': 4.6.0
+      '@umijs/bundler-utils': 4.6.3
+      '@umijs/utils': 4.6.3
     transitivePeerDependencies:
       - supports-color
 
@@ -15490,17 +15487,17 @@ snapshots:
 
   '@umijs/history@5.3.1':
     dependencies:
-      '@babel/runtime': 7.23.6
+      '@babel/runtime': 7.28.4
       query-string: 6.14.1
 
-  '@umijs/lint@4.6.0(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(stylelint@14.8.2)(typescript@5.9.3)':
+  '@umijs/lint@4.6.3(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(stylelint@14.8.2)(typescript@5.9.3)':
     dependencies:
       '@babel/core': 7.23.6
       '@babel/eslint-parser': 7.23.3(@babel/core@7.23.6)(eslint@8.35.0)
       '@stylelint/postcss-css-in-js': 0.38.0(postcss-syntax@0.36.2(postcss@8.5.6))(postcss@8.5.6)
       '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@5.62.0(eslint@8.35.0)(typescript@5.9.3))(eslint@8.35.0)(typescript@5.9.3)
       '@typescript-eslint/parser': 5.62.0(eslint@8.35.0)(typescript@5.9.3)
-      '@umijs/babel-preset-umi': 4.6.0
+      '@umijs/babel-preset-umi': 4.6.3
       eslint-plugin-jest: 27.2.3(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@8.35.0)(typescript@5.9.3))(eslint@8.35.0)(typescript@5.9.3))(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(typescript@5.9.3)
       eslint-plugin-react: 7.33.2(eslint@8.35.0)
       eslint-plugin-react-hooks: 4.6.0(eslint@8.35.0)
@@ -15594,14 +15591,14 @@ snapshots:
       - supports-color
       - typescript
 
-  '@umijs/max@4.6.0(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(@types/webpack@5.28.5)(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)':
+  '@umijs/max@4.6.3(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(@types/webpack@5.28.5)(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)':
     dependencies:
-      '@umijs/lint': 4.6.0(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(stylelint@14.8.2)(typescript@5.9.3)
-      '@umijs/plugins': 4.6.0(@babel/core@7.28.5)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(antd@4.24.16(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
+      '@umijs/lint': 4.6.3(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(stylelint@14.8.2)(typescript@5.9.3)
+      '@umijs/plugins': 4.6.3(@babel/core@7.28.5)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(antd@4.24.16(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       antd: 4.24.16(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       eslint: 8.35.0
       stylelint: 14.8.2
-      umi: 4.6.0(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
+      umi: 4.6.3(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@rspack/core'
@@ -15644,11 +15641,11 @@ snapshots:
       - webpack-hot-middleware
       - webpack-plugin-serve
 
-  '@umijs/mfsu@4.6.0':
+  '@umijs/mfsu@4.6.3':
     dependencies:
-      '@umijs/bundler-esbuild': 4.6.0
-      '@umijs/bundler-utils': 4.6.0
-      '@umijs/utils': 4.6.0
+      '@umijs/bundler-esbuild': 4.6.3
+      '@umijs/bundler-utils': 4.6.3
+      '@umijs/utils': 4.6.3
       enhanced-resolve: 5.9.3
       is-equal: 1.7.0
     transitivePeerDependencies:
@@ -15678,7 +15675,7 @@ snapshots:
       - encoding
       - typescript
 
-  '@umijs/plugin-run@4.6.0':
+  '@umijs/plugin-run@4.6.3':
     dependencies:
       tsx: 3.12.2
 
@@ -15772,7 +15769,7 @@ snapshots:
       - react-native
       - supports-color
 
-  '@umijs/plugins@4.6.0(@babel/core@7.28.5)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(antd@4.24.16(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)':
+  '@umijs/plugins@4.6.3(@babel/core@7.28.5)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(antd@4.24.16(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)':
     dependencies:
       '@ahooksjs/use-request': 2.8.15(react@19.2.0)
       '@ant-design/antd-theme-variable': 1.0.0
@@ -15782,7 +15779,7 @@ snapshots:
       '@ant-design/pro-components': 2.8.10(antd@4.24.16(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       '@tanstack/react-query': 4.42.0(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       '@tanstack/react-query-devtools': 4.42.0(@tanstack/react-query@4.42.0(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
-      '@umijs/bundler-utils': 4.6.0
+      '@umijs/bundler-utils': 4.6.3
       '@umijs/valtio': 1.0.4(@types/react@19.2.7)(react@19.2.0)
       antd-dayjs-webpack-plugin: 1.0.6(dayjs@1.11.19)
       axios: 0.27.2
@@ -15817,30 +15814,30 @@ snapshots:
       - react-native
       - supports-color
 
-  '@umijs/preset-umi@4.6.0(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(lightningcss@1.22.1)(rollup@3.29.5)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)':
+  '@umijs/preset-umi@4.6.3(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(lightningcss@1.22.1)(rollup@3.29.5)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)':
     dependencies:
       '@iconify/utils': 2.1.1
       '@stagewise/toolbar': 0.6.2
       '@svgr/core': 6.5.1
-      '@umijs/ast': 4.6.0
-      '@umijs/babel-preset-umi': 4.6.0
-      '@umijs/bundler-esbuild': 4.6.0
+      '@umijs/ast': 4.6.3
+      '@umijs/babel-preset-umi': 4.6.3
+      '@umijs/bundler-esbuild': 4.6.3
       '@umijs/bundler-mako': 0.11.10(postcss@8.5.6)(sass@1.54.0)(typescript@5.9.3)(webpack@5.103.0)
-      '@umijs/bundler-utils': 4.6.0
-      '@umijs/bundler-utoopack': 4.6.0(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
-      '@umijs/bundler-vite': 4.6.0(@types/node@24.10.1)(lightningcss@1.22.1)(postcss@8.5.6)(rollup@3.29.5)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1)
-      '@umijs/bundler-webpack': 4.6.0(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
-      '@umijs/core': 4.6.0
+      '@umijs/bundler-utils': 4.6.3
+      '@umijs/bundler-utoopack': 4.6.3(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
+      '@umijs/bundler-vite': 4.6.3(@types/node@24.10.1)(lightningcss@1.22.1)(postcss@8.5.6)(rollup@3.29.5)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1)
+      '@umijs/bundler-webpack': 4.6.3(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
+      '@umijs/core': 4.6.3
       '@umijs/did-you-know': 1.0.4
       '@umijs/es-module-parser': 0.0.7
       '@umijs/history': 5.3.1
-      '@umijs/mfsu': 4.6.0
-      '@umijs/plugin-run': 4.6.0
-      '@umijs/renderer-react': 4.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@umijs/server': 4.6.0
+      '@umijs/mfsu': 4.6.3
+      '@umijs/plugin-run': 4.6.3
+      '@umijs/renderer-react': 4.6.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@umijs/server': 4.6.3
       '@umijs/ui': 3.0.1
-      '@umijs/utils': 4.6.0
-      '@umijs/zod2ts': 4.6.0
+      '@umijs/utils': 4.6.3
+      '@umijs/zod2ts': 4.6.3
       babel-plugin-dynamic-import-node: 2.3.3
       babel-plugin-react-compiler: 0.0.0-experimental-c23de8d-20240515
       click-to-react-component: 1.1.0(@types/react@19.2.7)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -15900,7 +15897,7 @@ snapshots:
       '@types/webpack': 5.28.5
       type-fest: 0.21.3
 
-  '@umijs/renderer-react@4.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@umijs/renderer-react@4.6.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@babel/runtime': 7.23.6
       '@loadable/component': 5.15.2(react@18.3.1)
@@ -15910,7 +15907,7 @@ snapshots:
       react-helmet-async: 1.3.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-router-dom: 6.3.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
 
-  '@umijs/renderer-react@4.6.0(react-dom@19.2.0(react@19.2.0))(react@19.2.0)':
+  '@umijs/renderer-react@4.6.3(react-dom@19.2.0(react@19.2.0))(react@19.2.0)':
     dependencies:
       '@babel/runtime': 7.23.6
       '@loadable/component': 5.15.2(react@19.2.0)
@@ -15920,21 +15917,21 @@ snapshots:
       react-helmet-async: 1.3.0(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       react-router-dom: 6.3.0(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
 
-  '@umijs/request-record@1.1.4(umi@4.6.0(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0))':
+  '@umijs/request-record@1.1.4(umi@4.6.3(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0))':
     dependencies:
       chokidar: 3.6.0
       express: 4.21.2
       lodash: 4.17.21
       prettier: 2.8.8
-      umi: 4.6.0(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
+      umi: 4.6.3(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
     transitivePeerDependencies:
       - supports-color
 
   '@umijs/route-utils@4.0.3': {}
 
-  '@umijs/server@4.6.0':
+  '@umijs/server@4.6.3':
     dependencies:
-      '@umijs/bundler-utils': 4.6.0
+      '@umijs/bundler-utils': 4.6.3
       history: 5.3.0
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
@@ -15942,12 +15939,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@umijs/test@4.6.0(@babel/core@7.28.5)':
+  '@umijs/test@4.6.3(@babel/core@7.28.5)':
     dependencies:
       '@babel/plugin-transform-modules-commonjs': 7.23.3(@babel/core@7.28.5)
       '@jest/types': 27.5.1
-      '@umijs/bundler-utils': 4.6.0
-      '@umijs/utils': 4.6.0
+      '@umijs/bundler-utils': 4.6.3
+      '@umijs/utils': 4.6.3
       babel-jest: 29.7.0(@babel/core@7.28.5)
       esbuild: 0.21.4
       identity-obj-proxy: 3.0.0
@@ -15972,7 +15969,7 @@ snapshots:
       chokidar: 3.5.3
       pino: 7.11.0
 
-  '@umijs/utils@4.6.0':
+  '@umijs/utils@4.6.3':
     dependencies:
       chokidar: 3.5.3
       pino: 7.11.0
@@ -15984,7 +15981,7 @@ snapshots:
       - '@types/react'
       - react
 
-  '@umijs/zod2ts@4.6.0': {}
+  '@umijs/zod2ts@4.6.3': {}
 
   '@ungap/structured-clone@1.3.0': {}
 
@@ -16047,22 +16044,22 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.11.1':
     optional: true
 
-  '@utoo/pack-darwin-arm64@1.0.1-alpha.0':
+  '@utoo/pack-darwin-arm64@1.0.2':
     optional: true
 
-  '@utoo/pack-darwin-x64@1.0.1-alpha.0':
+  '@utoo/pack-darwin-x64@1.0.2':
     optional: true
 
-  '@utoo/pack-linux-arm64-gnu@1.0.1-alpha.0':
+  '@utoo/pack-linux-arm64-gnu@1.0.2':
     optional: true
 
-  '@utoo/pack-linux-arm64-musl@1.0.1-alpha.0':
+  '@utoo/pack-linux-arm64-musl@1.0.2':
     optional: true
 
-  '@utoo/pack-linux-x64-gnu@1.0.1-alpha.0':
+  '@utoo/pack-linux-x64-gnu@1.0.2':
     optional: true
 
-  '@utoo/pack-linux-x64-musl@1.0.1-alpha.0':
+  '@utoo/pack-linux-x64-musl@1.0.2':
     optional: true
 
   '@utoo/pack-shared@0.0.7':
@@ -16070,10 +16067,10 @@ snapshots:
       '@babel/code-frame': 7.22.5
       picocolors: 1.1.1
 
-  '@utoo/pack-win32-x64-msvc@1.0.1-alpha.0':
+  '@utoo/pack-win32-x64-msvc@1.0.2':
     optional: true
 
-  '@utoo/pack@1.0.1-alpha.0(@types/webpack@5.28.5)(webpack@5.103.0)':
+  '@utoo/pack@1.0.2(@types/webpack@5.28.5)(webpack@5.103.0)':
     dependencies:
       '@babel/code-frame': 7.22.5
       '@swc/helpers': 0.5.15
@@ -16093,13 +16090,13 @@ snapshots:
       send: 0.17.1
       ws: 8.18.3
     optionalDependencies:
-      '@utoo/pack-darwin-arm64': 1.0.1-alpha.0
-      '@utoo/pack-darwin-x64': 1.0.1-alpha.0
-      '@utoo/pack-linux-arm64-gnu': 1.0.1-alpha.0
-      '@utoo/pack-linux-arm64-musl': 1.0.1-alpha.0
-      '@utoo/pack-linux-x64-gnu': 1.0.1-alpha.0
-      '@utoo/pack-linux-x64-musl': 1.0.1-alpha.0
-      '@utoo/pack-win32-x64-msvc': 1.0.1-alpha.0
+      '@utoo/pack-darwin-arm64': 1.0.2
+      '@utoo/pack-darwin-x64': 1.0.2
+      '@utoo/pack-linux-arm64-gnu': 1.0.2
+      '@utoo/pack-linux-arm64-musl': 1.0.2
+      '@utoo/pack-linux-x64-gnu': 1.0.2
+      '@utoo/pack-linux-x64-musl': 1.0.2
+      '@utoo/pack-win32-x64-msvc': 1.0.2
     transitivePeerDependencies:
       - '@rspack/core'
       - bufferutil
@@ -21059,7 +21056,7 @@ snapshots:
 
   md5.js@1.3.5:
     dependencies:
-      hash-base: 3.0.5
+      hash-base: 3.1.2
       inherits: 2.0.4
       safe-buffer: 5.2.1
 
@@ -22441,7 +22438,7 @@ snapshots:
       lodash: 4.17.21
       postcss: 8.5.6
 
-  postcss-syntax@0.36.2(postcss-html@0.36.0)(postcss-less@3.1.4)(postcss-scss@2.1.1)(postcss@7.0.39):
+  postcss-syntax@0.36.2(postcss-html@0.36.0(postcss-syntax@0.36.2(postcss@8.5.6))(postcss@7.0.39))(postcss-less@3.1.4)(postcss-scss@2.1.1)(postcss@7.0.39):
     dependencies:
       postcss: 7.0.39
     optionalDependencies:
@@ -23448,7 +23445,7 @@ snapshots:
 
   react-helmet-async@1.3.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
-      '@babel/runtime': 7.23.6
+      '@babel/runtime': 7.28.4
       invariant: 2.2.4
       prop-types: 15.8.1
       react: 18.3.1
@@ -23458,7 +23455,7 @@ snapshots:
 
   react-helmet-async@1.3.0(react-dom@19.2.0(react@19.2.0))(react@19.2.0):
     dependencies:
-      '@babel/runtime': 7.23.6
+      '@babel/runtime': 7.28.4
       invariant: 2.2.4
       prop-types: 15.8.1
       react: 19.2.0
@@ -24829,7 +24826,7 @@ snapshots:
       postcss-sass: 0.4.4
       postcss-scss: 2.1.1
       postcss-selector-parser: 6.1.2
-      postcss-syntax: 0.36.2(postcss-html@0.36.0)(postcss-less@3.1.4)(postcss-scss@2.1.1)(postcss@7.0.39)
+      postcss-syntax: 0.36.2(postcss-html@0.36.0(postcss-syntax@0.36.2(postcss@8.5.6))(postcss@7.0.39))(postcss-less@3.1.4)(postcss-scss@2.1.1)(postcss@7.0.39)
       postcss-value-parser: 4.2.0
       resolve-from: 5.0.0
       slash: 3.0.0
@@ -25274,12 +25271,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  umi-presets-pro@2.0.3(@babel/core@7.28.5)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(antd@5.29.1(date-fns@2.30.0)(moment@2.30.1)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(chokidar@3.6.0)(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(encoding@0.1.13)(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(typescript@5.9.3)(umi@4.6.0(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)):
+  umi-presets-pro@2.0.3(@babel/core@7.28.5)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(antd@5.29.1(date-fns@2.30.0)(moment@2.30.1)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(chokidar@3.6.0)(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(encoding@0.1.13)(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(typescript@5.9.3)(umi@4.6.3(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)):
     dependencies:
       '@alita/plugins': 3.5.5(@babel/core@7.28.5)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(antd@5.29.1(date-fns@2.30.0)(moment@2.30.1)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       '@umijs/max-plugin-openapi': 2.0.3(chokidar@3.6.0)(encoding@0.1.13)(typescript@5.9.3)
       '@umijs/plugins': 4.5.3(@babel/core@7.28.5)(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(antd@5.29.1(date-fns@2.30.0)(moment@2.30.1)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(dva@2.5.0-beta.2(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(rc-field-form@2.7.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
-      '@umijs/request-record': 1.1.4(umi@4.6.0(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0))
+      '@umijs/request-record': 1.1.4(umi@4.6.3(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0))
       swagger-ui-dist: 4.19.1
     transitivePeerDependencies:
       - '@babel/core'
@@ -25333,18 +25330,18 @@ snapshots:
       prettier: 1.15.3
       slash2: 2.0.0
 
-  umi@4.6.0(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0):
+  umi@4.6.3(@babel/core@7.28.5)(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(lightningcss@1.22.1)(prettier@2.8.8)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(rollup@3.29.5)(sass@1.54.0)(stylelint@14.8.2)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0):
     dependencies:
       '@babel/runtime': 7.23.6
-      '@umijs/bundler-utils': 4.6.0
-      '@umijs/bundler-webpack': 4.6.0(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
-      '@umijs/core': 4.6.0
-      '@umijs/lint': 4.6.0(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(stylelint@14.8.2)(typescript@5.9.3)
-      '@umijs/preset-umi': 4.6.0(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(lightningcss@1.22.1)(rollup@3.29.5)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
-      '@umijs/renderer-react': 4.6.0(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
-      '@umijs/server': 4.6.0
-      '@umijs/test': 4.6.0(@babel/core@7.28.5)
-      '@umijs/utils': 4.6.0
+      '@umijs/bundler-utils': 4.6.3
+      '@umijs/bundler-webpack': 4.6.3(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
+      '@umijs/core': 4.6.3
+      '@umijs/lint': 4.6.3(eslint@8.35.0)(jest@30.2.0(@types/node@24.10.1)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.10.1)(typescript@5.9.3)))(stylelint@14.8.2)(typescript@5.9.3)
+      '@umijs/preset-umi': 4.6.3(@types/node@24.10.1)(@types/react@19.2.7)(@types/webpack@5.28.5)(lightningcss@1.22.1)(rollup@3.29.5)(sass@1.54.0)(sugarss@2.0.0)(terser@5.44.1)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
+      '@umijs/renderer-react': 4.6.3(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
+      '@umijs/server': 4.6.3
+      '@umijs/test': 4.6.3(@babel/core@7.28.5)
+      '@umijs/utils': 4.6.3
       prettier-plugin-organize-imports: 3.2.4(prettier@2.8.8)(typescript@5.9.3)
       prettier-plugin-packagejson: 2.4.3(prettier@2.8.8)
     transitivePeerDependencies:
