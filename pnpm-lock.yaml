@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@utoo/pack': 1.0.0-alpha.1
+  '@utoo/pack': 1.0.1-alpha.0
 
 importers:
 
@@ -3226,38 +3226,38 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@utoo/pack-darwin-arm64@1.0.0-alpha.1':
-    resolution: {integrity: sha512-zhP8b0Tmlum0IrWVcQ7dzZg5lMpWmQwON5fn+2HXxTAu1PZyvchNMCTTXPonPR6a3vNVO79qleGoNY5KLP2K1Q==}
+  '@utoo/pack-darwin-arm64@1.0.1-alpha.0':
+    resolution: {integrity: sha512-MLcDdt+fIVhYU8OZi0pA6PY7vl41lcsSRUVCX1peIcWQV7V7WGTQ+Q2VLTStJCUAkoeC79XOEvuvky1cya08ZA==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [darwin]
 
-  '@utoo/pack-darwin-x64@1.0.0-alpha.1':
-    resolution: {integrity: sha512-goEm9WOtKBFgHZIy/h0PDDqOrwXBvKDXukLc9v+DoOeexuqip8EVgnqfH8cObvN74UEZIliCve5ekuahH+6wiA==}
+  '@utoo/pack-darwin-x64@1.0.1-alpha.0':
+    resolution: {integrity: sha512-PhqzGyYEwHkWNdP+YmajJmSXP6ilm5i8KYdE5On6bgdyIubjQQ9K+a+DT5kIhBmeXsmNJIiglq1FifDVzklziw==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [darwin]
 
-  '@utoo/pack-linux-arm64-gnu@1.0.0-alpha.1':
-    resolution: {integrity: sha512-kW+FIJBt7LF3iq/gimeXP01pVRoGzd5Cl7dvoi1V00E4En198MsvD9SsHeokQ2CWQlZ6J9cT5obNuLBusEO/fg==}
+  '@utoo/pack-linux-arm64-gnu@1.0.1-alpha.0':
+    resolution: {integrity: sha512-vqplhPXfFyavWWJ7OohO2peAhM3IGuNAiaT0DYXZl3ETsWeRFdbr+jyWEubYlty2Me1gQctYapLNweFgKgdhUg==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [linux]
 
-  '@utoo/pack-linux-arm64-musl@1.0.0-alpha.1':
-    resolution: {integrity: sha512-1MUT5FiZ3vGo6bBgYjf6eDxP7dOXq7tHku4E9pYyIshMCi64QWCHDlI/dxPl1mifEoghwyGVZ0diVXyzxi+MJw==}
+  '@utoo/pack-linux-arm64-musl@1.0.1-alpha.0':
+    resolution: {integrity: sha512-SDwYaLKOjAgoMX1f1k92wPgtxUE24N75DACUKCMQcfkfRqv1zSPGoFHQ9k0HB2HJvL+fVXNQtTAAdEK8Qj7w0w==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [linux]
 
-  '@utoo/pack-linux-x64-gnu@1.0.0-alpha.1':
-    resolution: {integrity: sha512-cNiJ4oTWru3KmfH/UW3XQr4ODpMnLfh5lcEpDLBXKiDiIpv4lsQKHIHFrVc1mXtFdrFdVBw1ApGwk3tbJoKdPg==}
+  '@utoo/pack-linux-x64-gnu@1.0.1-alpha.0':
+    resolution: {integrity: sha512-n3WUJixoiYlkZSEH8SnmdqQsy8AsP1Eq7hJz0lRbSDZXx5LNcwJIxsFXAMGHwCZ4dDq+dMTx1FnKbBkGA3iqfA==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [linux]
 
-  '@utoo/pack-linux-x64-musl@1.0.0-alpha.1':
-    resolution: {integrity: sha512-scNlmGolthQDi7CuYA6VY9P0RhZYgdbCr9Q5qThB21V3rL8lDq3a5VQyJrAOoWg/xOOtqTlcV8XBbil9nd6iHA==}
+  '@utoo/pack-linux-x64-musl@1.0.1-alpha.0':
+    resolution: {integrity: sha512-14Xu5v0yKtOa6jEKDaPw6tP7ops42nh+uuVfR2OEUZ7Idpbs5tppe0q6s1ktRRkKIZpb3VfzOQiR+Klj4S8FXQ==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [linux]
@@ -3266,14 +3266,14 @@ packages:
     resolution: {integrity: sha512-CATHVePPWDirHvej0dR2x6nYPHjXgggpiMPOC846z1a9En20r3G1xrMkDBcNDbKlWJ2uF+kyR3qzcrLCCH+YCw==}
     engines: {node: '>= 20'}
 
-  '@utoo/pack-win32-x64-msvc@1.0.0-alpha.1':
-    resolution: {integrity: sha512-3CxxCYlZzyD1/43ACDuDl2i9hE7iS/RjlXcITEvwuCQdYIZi4i9Js+eBY0cab+DQBwdHczRRP5PmmctFW5gozw==}
+  '@utoo/pack-win32-x64-msvc@1.0.1-alpha.0':
+    resolution: {integrity: sha512-lcAp7JvJJAHgtsrtBxmGtvORqtMgarjUtt0qmOMECXJ13VfUVeQlGBlzEQxfODueD4xQ4sFMZz40Pz6P3dKMSw==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [win32]
 
-  '@utoo/pack@1.0.0-alpha.1':
-    resolution: {integrity: sha512-EP/Vaz5G6Sqy69E1krRIyN+qokaV2XiOIz8CmA0E4t8bcIPKZGeXD+Yl/ya+iFPqOXwhbwLGOFch7voMgKvnZg==}
+  '@utoo/pack@1.0.1-alpha.0':
+    resolution: {integrity: sha512-bNFfFleSiz0yVUWTZThyN7wmStBHLhxzJX7VRy1yqcrC2F9UIKBQd8tBJoRgttNP/t0vXZWahkoUQtDvcXgvkQ==}
     engines: {node: '>= 20'}
     peerDependencies:
       '@types/webpack': ^5.28.5
@@ -15319,7 +15319,7 @@ snapshots:
     dependencies:
       '@umijs/bundler-utils': 4.6.0
       '@umijs/bundler-webpack': 4.6.0(@types/webpack@5.28.5)(type-fest@0.21.3)(typescript@5.9.3)(webpack@5.103.0)
-      '@utoo/pack': 1.0.0-alpha.1(@types/webpack@5.28.5)(webpack@5.103.0)
+      '@utoo/pack': 1.0.1-alpha.0(@types/webpack@5.28.5)(webpack@5.103.0)
       compression: 1.8.1
       connect-history-api-fallback: 2.0.0
       cors: 2.8.5
@@ -16047,22 +16047,22 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.11.1':
     optional: true
 
-  '@utoo/pack-darwin-arm64@1.0.0-alpha.1':
+  '@utoo/pack-darwin-arm64@1.0.1-alpha.0':
     optional: true
 
-  '@utoo/pack-darwin-x64@1.0.0-alpha.1':
+  '@utoo/pack-darwin-x64@1.0.1-alpha.0':
     optional: true
 
-  '@utoo/pack-linux-arm64-gnu@1.0.0-alpha.1':
+  '@utoo/pack-linux-arm64-gnu@1.0.1-alpha.0':
     optional: true
 
-  '@utoo/pack-linux-arm64-musl@1.0.0-alpha.1':
+  '@utoo/pack-linux-arm64-musl@1.0.1-alpha.0':
     optional: true
 
-  '@utoo/pack-linux-x64-gnu@1.0.0-alpha.1':
+  '@utoo/pack-linux-x64-gnu@1.0.1-alpha.0':
     optional: true
 
-  '@utoo/pack-linux-x64-musl@1.0.0-alpha.1':
+  '@utoo/pack-linux-x64-musl@1.0.1-alpha.0':
     optional: true
 
   '@utoo/pack-shared@0.0.7':
@@ -16070,10 +16070,10 @@ snapshots:
       '@babel/code-frame': 7.22.5
       picocolors: 1.1.1
 
-  '@utoo/pack-win32-x64-msvc@1.0.0-alpha.1':
+  '@utoo/pack-win32-x64-msvc@1.0.1-alpha.0':
     optional: true
 
-  '@utoo/pack@1.0.0-alpha.1(@types/webpack@5.28.5)(webpack@5.103.0)':
+  '@utoo/pack@1.0.1-alpha.0(@types/webpack@5.28.5)(webpack@5.103.0)':
     dependencies:
       '@babel/code-frame': 7.22.5
       '@swc/helpers': 0.5.15
@@ -16093,13 +16093,13 @@ snapshots:
       send: 0.17.1
       ws: 8.18.3
     optionalDependencies:
-      '@utoo/pack-darwin-arm64': 1.0.0-alpha.1
-      '@utoo/pack-darwin-x64': 1.0.0-alpha.1
-      '@utoo/pack-linux-arm64-gnu': 1.0.0-alpha.1
-      '@utoo/pack-linux-arm64-musl': 1.0.0-alpha.1
-      '@utoo/pack-linux-x64-gnu': 1.0.0-alpha.1
-      '@utoo/pack-linux-x64-musl': 1.0.0-alpha.1
-      '@utoo/pack-win32-x64-msvc': 1.0.0-alpha.1
+      '@utoo/pack-darwin-arm64': 1.0.1-alpha.0
+      '@utoo/pack-darwin-x64': 1.0.1-alpha.0
+      '@utoo/pack-linux-arm64-gnu': 1.0.1-alpha.0
+      '@utoo/pack-linux-arm64-musl': 1.0.1-alpha.0
+      '@utoo/pack-linux-x64-gnu': 1.0.1-alpha.0
+      '@utoo/pack-linux-x64-musl': 1.0.1-alpha.0
+      '@utoo/pack-win32-x64-msvc': 1.0.1-alpha.0
     transitivePeerDependencies:
       - '@rspack/core'
       - bufferutil
